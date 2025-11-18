@@ -62,6 +62,29 @@
 13. Para entrar al modo edicion, se debe presionar a uno de los familiares que se muestran en la visualizacion del arbol, para salir del modo edicion, se deben guardar los cambios o presionar el boton de cancelar como se menciono anteriormente.
 <img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/f5b31ead-fa5b-4a4b-86fa-f7b56d650da4" />
 
-***
 
 # 2. Ventana de estadisticas
+1. Al entrar a esta ventana, el usuario se va a encontrar con 3 datos sobre el mapa y una tabla con pares de personas y distancias, todos estos datos se actualizan a medida que cambia el arbol genealogico.
+<img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/45e4eff7-8075-44ab-829a-394d3cd029d4" />
+
+***
+
+2. En la parte superior, el usuario va a encontrar los 3 datos, uno corresponde al par de familiares que se encuentran a mayor distancia entre ellos, el segundo corresponde al par de familiares que se encuentran a menor distancia entre ellos y el tercero corresponde al promedio de todas las distancias de todos los familiares.
+<img width="952" height="146" alt="image" src="https://github.com/user-attachments/assets/95f14c54-a333-4467-a420-166a43f9727d" />
+
+***
+
+3. El boton de recalcular ahora tiene como funcion realizar otra vez todos los calculos en caso de que hayan resultados errones o directamente en el caso en el que no se este tomando en cuenta algun par de familiares.
+<img width="191" height="61" alt="image" src="https://github.com/user-attachments/assets/c61bd71c-53f6-4715-ac17-666156441746" />
+
+***
+
+4. El usuario se va a encontrar con una tabla que muestra todos los pares de familiares con sus respectivas distancias en km y en m, ademas, hay un contador que indica cuantos pares hay presentes en el momento.
+<img width="1903" height="822" alt="image" src="https://github.com/user-attachments/assets/eb800b9a-a419-4a27-9ec8-68dbd60f5139" />
+
+***
+
+5. El boton de volver al menu principal, como dice su nombre, vuelve al menu principal cerrando la ventana de estadisticas.
+<img width="245" height="72" alt="image" src="https://github.com/user-attachments/assets/6c1baae8-b810-4f82-a331-13e8dedacf14" />
+
+# 3. Ventana de mapa
