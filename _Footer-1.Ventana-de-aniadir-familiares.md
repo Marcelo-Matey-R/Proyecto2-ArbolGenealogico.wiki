@@ -1,4 +1,4 @@
-**Ventana de aniadir familiares**
+# 1. Ventana de aniadir familiares
 1. Al entrar a la ventana mediante el menu principal, el usuario se va a encontrar con el formulario que aparece en la imagen y con un espacio en blanco a la derecha, ese espacio en blanco corresponde a la visualizacion del arbol a medida que este se modifica en la misma ventana.
 <img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/a1826a99-4b29-4bea-973e-7e707200f013" />
 
