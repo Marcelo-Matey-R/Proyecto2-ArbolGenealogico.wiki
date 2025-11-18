@@ -61,3 +61,7 @@
 
 13. Para entrar al modo edicion, se debe presionar a uno de los familiares que se muestran en la visualizacion del arbol, para salir del modo edicion, se deben guardar los cambios o presionar el boton de cancelar como se menciono anteriormente.
 <img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/f5b31ead-fa5b-4a4b-86fa-f7b56d650da4" />
+
+***
+
+# 2. Ventana de estadisticas
