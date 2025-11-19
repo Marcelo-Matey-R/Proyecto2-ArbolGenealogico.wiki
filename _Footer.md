@@ -1,4 +1,4 @@
-# 1. Ventana de aniadir familiares
+# 1. Ventana de añadir familiares
 1. Al entrar a la ventana mediante el menu principal, el usuario se va a encontrar con el formulario que aparece en la imagen y con un espacio en blanco a la derecha, ese espacio en blanco corresponde a la visualizacion del arbol a medida que este se modifica en la misma ventana.
 <img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/a1826a99-4b29-4bea-973e-7e707200f013" />
 
@@ -19,52 +19,52 @@
 
 ***
 
-5. El quinto espacio corresponde a las coordenadas del familiar, en este espacio se debe colocar coordenadas que se encuentren en un formato plus code, por ejemplo, 66XRGG73+JH, si el usuario ingresa cualquier otro tipo de coordenada que no tenga similitudes con el ejemplo dado, aparecera un mensaje informandole sobre el error, el boton de convertir otorga las coordenadas en formato lon, lat.
+5. El quinto espacio corresponde a las coordenadas del familiar, en este espacio se debe colocar coordenadas que se encuentren en un formato plus code, por ejemplo, 66XRGG73+JH, si el usuario ingresa cualquier otro tipo de coordenada que no tenga similitudes con el ejemplo dado, aparecerá un mensaje informandole sobre el error, el botón de convertir otorga las coordenadas en formato lon, lat.
 <img width="507" height="90" alt="image" src="https://github.com/user-attachments/assets/bb276e17-3fb0-44f7-a258-711b7f99ea9e" />
 
 ***
 
-6. El sexto espacio corresponde a la descripcion del familiar, este espacio es completamente opcional, no es necesario rellenarlo.
+6. El sexto espacio corresponde a la descripción del familiar, este espacio es completamente opcional, no es necesario rellenarlo.
 <img width="513" height="143" alt="image" src="https://github.com/user-attachments/assets/de04091d-a9eb-4b7a-a859-fa181dfefe27" />
 
 ***
 
-7. El septimo espacio corresponde a la seleccion de padre/madre, en este espacio se puede seleccionar el padre o madre del familiar que se esta creando, para que comiencen a aparecer opciones para rellenar el espacio primero se deben crear otros familiares.
+7. El séptimo espacio corresponde a la selección de padre/madre, en este espacio se puede seleccionar el padre o madre del familiar que se esta creando, para que comiencen a aparecer opciones para rellenar el espacio primero se deben crear otros familiares.
 <img width="507" height="63" alt="image" src="https://github.com/user-attachments/assets/a474182d-d297-40da-8018-4fd591b138af" />
 
 ***
 
-8. En el octavo espacio se tiene la opcion de colocar una imagen para el familiar, esta opcion es totalmente opcional, en caso de que no se ponga una imagen, aparecera la inicial del familiar en la representacion visual del arbol.
+8. En el octavo espacio se tiene la opción de colocar una imagen para el familiar, esta opción es totalmente opcional, en caso de que no se ponga una imagen, aparecerá la inicial del familiar en la representación visual del árbol.
 <img width="341" height="166" alt="image" src="https://github.com/user-attachments/assets/aae6841d-61ce-40f9-ba51-58d2c44df685" />
 
 ***
 
-9. Al presionar el boton de cargar foto, se abrira el explorador de archivos, en ese momento el usuario debe buscar la imagen que desea colocar para el familiar que se esta creando.
+9. Al presionar el botón de cargar foto, se abrirá el explorador de archivos, en ese momento el usuario debe buscar la imagen que desea colocar para el familiar que se esta creando.
 <img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/352c9fb2-a241-43ba-8842-230e6dc2ee8d" />
 
 ***
 
-10. En el noveno espacio se tiene la seleccion de pareja, esto tiene un funcionamiento similar a la seleccion de padre/madre, eso significa que comenzaran a aparecer opciones a medida que se creen familiares.
+10. En el noveno espacio se tiene la selección de pareja, esto tiene un funcionamiento similar a la selección de padre/madre, eso significa que comenzaran a aparecer opciones a medida que se creen familiares.
 <img width="491" height="42" alt="image" src="https://github.com/user-attachments/assets/c3b09b5e-a06c-44d5-8f21-22dd03ae8002" />
 
 ***
 
-11. Por ultimo, se tienen 3 botones, regresar, cancelar y guardar, la funcion del boton regresar consiste en volver al menu principal, la funcion del boton cancelar consiste en cancelar la edicion de un familiar y la funcion del boton de guardar corresponde a crear el familiar, ademas, tambien se verificara si los datos ingresados respetan las condiciones mencionadas anteriormente, en caso contrario, se le pide al usuario seguir las indicaciones que se dan en el mensaje de error.
+11. Por ultimo, se tienen 3 botones, regresar, cancelar y guardar, la función del botón regresar consiste en volver al menú principal, la función del boton cancelar consiste en cancelar la edición de un familiar y la función del botón de guardar corresponde a crear el familiar, además, también se verificara si los datos ingresados respetan las condiciones mencionadas anteriormente, en caso contrario, se le pide al usuario seguir las indicaciones que se dan en el mensaje de error.
 <img width="506" height="58" alt="image" src="https://github.com/user-attachments/assets/1c0360e2-3761-4a74-8094-1870be2497b2" />
 
 ***
 
-12. El lado derecho corresponde a la visualizacion grafica del arbol genealogico, este arbol va a ir variando su estructura a medida que se aniadan o se editen los familiares.
+12. El lado derecho corresponde a la visualización grafica del árbol genealógico, este árbol va a ir variando su estructura a medida que se añadan o se editen los familiares.
 <img width="1367" height="1036" alt="image" src="https://github.com/user-attachments/assets/df5e4f33-db11-475f-89d7-c64199a42fb9" />
 
 ***
 
-13. Para entrar al modo edicion, se debe presionar a uno de los familiares que se muestran en la visualizacion del arbol, para salir del modo edicion, se deben guardar los cambios o presionar el boton de cancelar como se menciono anteriormente.
+13. Para entrar al modo edición, se debe presionar a uno de los familiares que se muestran en la visualización del árbol, para salir del modo edición, se deben guardar los cambios o presionar el botón de cancelar como se menciono anteriormente.
 <img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/f5b31ead-fa5b-4a4b-86fa-f7b56d650da4" />
 
 
-# 2. Ventana de estadisticas
-1. Al entrar a esta ventana, el usuario se va a encontrar con 3 datos sobre el mapa y una tabla con pares de personas y distancias, todos estos datos se actualizan a medida que cambia el arbol genealogico.
+# 2. Ventana de estadísticas
+1. Al entrar a esta ventana, el usuario se va a encontrar con 3 datos sobre el mapa y una tabla con pares de personas y distancias, todos estos datos se actualizan a medida que cambia el árbol genealógico.
 <img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/45e4eff7-8075-44ab-829a-394d3cd029d4" />
 
 ***
@@ -74,7 +74,7 @@
 
 ***
 
-3. El boton de recalcular ahora tiene como funcion realizar otra vez todos los calculos en caso de que hayan resultados errones o directamente en el caso en el que no se este tomando en cuenta algun par de familiares.
+3. El botón de recalcular ahora tiene como función realizar otra vez todos los cálculos en caso de que hayan resultados erróneos o directamente en el caso en el que no se este tomando en cuenta algun par de familiares.
 <img width="191" height="61" alt="image" src="https://github.com/user-attachments/assets/c61bd71c-53f6-4715-ac17-666156441746" />
 
 ***
@@ -84,7 +84,7 @@
 
 ***
 
-5. El boton de volver al menu principal, como dice su nombre, vuelve al menu principal cerrando la ventana de estadisticas.
+5. El botón de volver al menú principal, como dice su nombre, vuelve al menú principal cerrando la ventana de estadísticas.
 <img width="245" height="72" alt="image" src="https://github.com/user-attachments/assets/6c1baae8-b810-4f82-a331-13e8dedacf14" />
 
 # 3. Ventana de mapa
