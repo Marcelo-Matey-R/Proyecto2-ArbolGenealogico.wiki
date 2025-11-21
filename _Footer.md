@@ -70,6 +70,7 @@
 ***
 
 2. En la parte superior, el usuario va a encontrar los 3 datos, uno corresponde al par de familiares que se encuentran a mayor distancia entre ellos, el segundo corresponde al par de familiares que se encuentran a menor distancia entre ellos y el tercero corresponde al promedio de todas las distancias de todos los familiares.
+Cabe aclarar que el cálculo de los familiares más cercanos no considera a quienes viven en la misma ubicación. En cambio, el promedio sí incluye a todas las parejas posibles, es decir, se obtiene sumando las distancias de cada combinación de dos personas (nC2) y dividiéndolo entre el total de estas parejas. 
 <img width="952" height="146" alt="image" src="https://github.com/user-attachments/assets/95f14c54-a333-4467-a420-166a43f9727d" />
 
 ***
