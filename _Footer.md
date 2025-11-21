@@ -32,6 +32,10 @@
 7. El séptimo espacio corresponde a la selección de padre/madre, en este espacio se puede seleccionar el padre o madre del familiar que se esta creando, para que comiencen a aparecer opciones para rellenar el espacio primero se deben crear otros familiares.
 <img width="507" height="63" alt="image" src="https://github.com/user-attachments/assets/a474182d-d297-40da-8018-4fd591b138af" />
 
+Al presionar este espacio la manera de selección es por medio de una lista con todos los individuos presentes en el árbol genealógico.
+
+<img width="402" height="107" alt="image" src="https://github.com/user-attachments/assets/384cf2e3-aa38-491b-863e-2f9f6646b7b4" />
+
 ***
 
 8. En el octavo espacio se tiene la opción de colocar una imagen para el familiar, esta opción es totalmente opcional, en caso de que no se ponga una imagen, aparecerá la inicial del familiar en la representación visual del árbol.
