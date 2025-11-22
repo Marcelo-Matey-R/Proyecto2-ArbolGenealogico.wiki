@@ -29,7 +29,7 @@ En conjunto, estas estructuras de datos permiten construir una aplicación que n
 
 
 ## 2.2. Diagrama de clases:
-<img width="3760" height="3038" alt="image" src="https://github.com/user-attachments/assets/2df8ad58-f4e9-4f4c-9a82-39b222573cee" />
+<img width="2908" height="2103" alt="image" src="https://github.com/user-attachments/assets/4185c985-695a-48b0-a1c5-5923447e8aab" />
 
 ***
 
