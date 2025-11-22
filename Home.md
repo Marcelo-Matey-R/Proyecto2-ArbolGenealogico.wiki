@@ -25,7 +25,7 @@ En conjunto, estas estructuras de datos permiten construir una aplicación que n
 
 # 2. Diagramas:
 ## 2.1. Diagrama de arquitectura:
-<img width="2104" height="777" alt="image" src="https://github.com/user-attachments/assets/2c233adf-54e6-41cd-b416-cada616882d6" />
+<img width="1600" height="485" alt="image" src="https://github.com/user-attachments/assets/29c88996-2bc6-47e6-a01f-6d8ec6f79b46" />
 
 
 ## 2.2. Diagrama de clases:
