@@ -93,9 +93,14 @@ Cabe aclarar que el cálculo de los familiares más cercanos no considera a quie
 <img width="245" height="72" alt="image" src="https://github.com/user-attachments/assets/6c1baae8-b810-4f82-a331-13e8dedacf14" />
 
 # 3. Ventana de mapa
+
+***
+
 1. En esta ventana se va a poder visualizar el mapa del mundo donde se van a poder ver a sus familiares en donde sus locaciones puestas en la ventana para añadir a los familiares. Sin embargo, en el caso que se decida ingresar antes de añadir un familiar esta va a ser la vista propuesta de la ventana donde se muestra un mapa del mundo vacío con un botón de regreso de color azul en la parte superior izquierda como se muestra a continuación:
 
 <img width="1913" height="1123" alt="Screenshot 2025-11-21 231043" src="https://github.com/user-attachments/assets/4a0448b1-fb15-422c-b16f-2f87b203a83b"/>
+
+***
 
 2. Pero, al ir añadiendo familiares estos van a ir apareciendo en el mapa como se muestra a continuación:
 
@@ -108,6 +113,8 @@ Cabe aclarar que el cálculo de los familiares más cercanos no considera a quie
 <img width="1472" height="656" alt="Screenshot 2025-11-21 230814" src="https://github.com/user-attachments/assets/b64541fe-fcf2-4a5f-910e-37a40d455cfa" />
 
 (Para los casos que hayan más de un familiar que viva en la misma locación se va a visualizar a la primera persona puesta en dicha locación, sin embargo, en caso que la locación de un familiar se actualice a la misma que otro familiar, la foto se actualizara a la de este ultimo.)
+
+***
 
 3. Por ultimo, el usuario después de ingresar a los familiares y hacer clic en la foto de alguno de ellos el mapa se va actualizar el mapa con un mensaje diciendo cual fue el familiar presionado (en caso que haya más de un familiar en la misma laicalización el mensaje va a mostrar el mensaje con los nombres de todos los que viven en dicho lugar) y líneas que unen a todos los familiares con el familiar presionado, donde cada línea se van a poder visualizar la distancia que hay entre el familiar y las personas (en este caso también aparece la distancia de 0 sobre el familiar presionado).
 
